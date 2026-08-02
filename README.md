@@ -2,12 +2,11 @@
 
 # 🔨 Forge
 
-<<<<<<< HEAD
 ## Operational Remediation Construction Engine
 
 > **Where Trusted Decisions Become Practical Solutions.**
 
-![Forge](assets/forge-hero-banner.png)
+![Forge](assets/forge-her-banner.png)
 
 ## Current Status
 
@@ -24,13 +23,6 @@ Forge v0.1
 ✅ End-to-End Demonstration
 
 🚧 Additional Constructors Planned
-=======
-## Operational Recommendation Engine
-
-> **Where Decisions Become Action.**
-
-<img width="1536" height="1024" alt="ChatGPT Image Aug 1, 2026, 06_42_54 PM" src="https://github.com/user-attachments/assets/47d4d879-3afa-44e4-8ee4-06d68cc19ec3" />
->>>>>>> 33564af6497508c32d0aabc4ffcf4dfcf1ecd6fc
 
 ---
 
