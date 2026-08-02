@@ -6,7 +6,7 @@
 
 > **Where Trusted Decisions Become Practical Solutions.**
 
-![Forge](assets/forge-her-banner.png)
+![Forge](assets/forge-hero-banner.png)
 
 ## Current Status
 
