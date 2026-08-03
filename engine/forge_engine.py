@@ -17,14 +17,12 @@ from constructors.configuration_constructor import (
     ConfigurationConstructor
 )
 
-from models.recommendation import Recommendation
-
 
 class ForgeEngine:
 
     def construct(
         self,
-        recommendation: Recommendation
+        recommendation
     ):
 
         if (
